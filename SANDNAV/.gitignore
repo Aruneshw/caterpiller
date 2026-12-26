@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.venv/
+recordings/
+offline_bundle/*
+!offline_bundle/.gitkeep

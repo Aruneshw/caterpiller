@@ -1,0 +1,7 @@
+# Experimental values, not validated for physical navigation.
+resolution_m: 0.05
+map_length_m: 9.0
+map_width_m: 5.0
+positive_height_m: 0.08
+negative_height_m: -0.06
+unknown_is_blocked: true

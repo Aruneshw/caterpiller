@@ -1,0 +1,14 @@
+# Unverified physical values are intentionally null. Never use simulation values on a robot.
+mode: simulation
+physical_motor_enable: false
+robot_length_m: null
+robot_width_m: null
+robot_height_m: null
+wheel_diameter_m: null
+effective_track_width_m: null
+encoder_pulses_per_revolution: null
+gear_ratio: null
+motor_controller: null
+camera_translation_m: null
+camera_rotation_rpy_rad: null
+braking_deceleration_mps2: null
